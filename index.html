@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Design - Hamburger Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">DevStudio</a>
+
+      <!-- Hamburger Button -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-cta-mobile">
+          <a href="#contact" class="btn btn-primary">Get Started</a>
+        </li>
+      </ul>
+
+      <!-- Desktop CTA (hidden on mobile, shown via CSS) -->
+      <a href="#contact" class="btn btn-primary nav-cta-desktop">Get Started</a>
+    </div>
+  </nav>
+
+  <!-- Mobile Overlay (optional dark background behind menu) -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">✨ Responsive Design Demo</span>
+        <h1>Build Sites That <span class="gradient-text">Look Amazing</span> On Every Screen</h1>
+        <p class="hero-description">
+          A complete demonstration of responsive web design using CSS media queries 
+          and a mobile-first hamburger navigation menu.
+        </p>
+        <div class="hero-buttons">
+          <a href="#features" class="btn btn-primary btn-lg">Explore Features</a>
+          <a href="#about" class="btn btn-secondary btn-lg">Learn More</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">4</span>
+            <span class="stat-label">Breakpoints</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Responsive</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">0</span>
+            <span class="stat-label">Frameworks</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="device-mockup">
+          <div class="mockup-desktop">
+            <div class="mockup-dot red"></div>
+            <div class="mockup-dot yellow"></div>
+            <div class="mockup-dot green"></div>
+            <div class="mockup-screen">
+              <div class="mockup-line long"></div>
+              <div class="mockup-line medium"></div>
+              <div class="mockup-line short"></div>
+              <div class="mockup-grid">
+                <div class="mockup-card"></div>
+                <div class="mockup-card"></div>
+                <div class="mockup-card"></div>
+              </div>
+            </div>
+          </div>
+          <div class="mockup-mobile">
+            <div class="mockup-notch"></div>
+            <div class="mockup-screen">
+              <div class="mockup-line long"></div>
+              <div class="mockup-line medium"></div>
+              <div class="mockup-card small"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES SECTION ========== -->
+  <section id="features" class="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Features</span>
+        <h2>What Makes This <span class="gradient-text">Responsive</span></h2>
+        <p class="section-description">Key techniques used to create a truly adaptive layout across all devices.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>Mobile-First</h3>
+          <p>Styles written for small screens first, then enhanced for larger viewports using min-width media queries.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🍔</div>
+          <h3>Hamburger Menu</h3>
+          <p>Navigation collapses into a compact three-line icon on mobile, expanding into a full menu on demand.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📐</div>
+          <h3>Flexible Grid</h3>
+          <p>CSS Grid and Flexbox layouts that automatically reflow columns based on available screen space.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🖼️</div>
+          <h3>Fluid Images</h3>
+          <p>Images scale proportionally within their containers using max-width: 100% to prevent overflow.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔤</div>
+          <h3>Responsive Type</h3>
+          <p>Font sizes adjust at each breakpoint using clamp() and media queries for optimal readability.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎨</div>
+          <h3>Adaptive Spacing</h3>
+          <p>Paddings, margins, and gaps change across breakpoints to maintain visual balance at every size.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT / BREAKPOINTS SECTION ========== -->
+  <section id="about" class="about">
+    <div class="container about-grid">
+      <div class="about-content">
+        <span class="badge">How It Works</span>
+        <h2>CSS Media Queries <span class="gradient-text">Breakpoints</span></h2>
+        <p>This page uses four key breakpoints to adapt the layout. Resize your browser to see them in action.</p>
+        <div class="breakpoint-list">
+          <div class="breakpoint-item">
+            <code>&lt; 640px</code>
+            <span>Mobile — Single column, hamburger menu</span>
+          </div>
+          <div class="breakpoint-item">
+            <code>≥ 640px</code>
+            <span>Small tablets — Two-column grid starts</span>
+          </div>
+          <div class="breakpoint-item">
+            <code>≥ 768px</code>
+            <span>Tablets — Navigation begins expanding</span>
+          </div>
+          <div class="breakpoint-item">
+            <code>≥ 1024px</code>
+            <span>Desktop — Full layout, horizontal nav</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-visual">
+        <div class="code-block">
+          <div class="code-header">
+            <span class="code-dot red"></span>
+            <span class="code-dot yellow"></span>
+            <span class="code-dot green"></span>
+            <span class="code-filename">styles.css</span>
+          </div>
+          <pre><code><span class="code-comment">/* Mobile First Base */</span>
+<span class="code-selector">.grid</span> {
+  <span class="code-property">display</span>: grid;
+  <span class="code-property">grid-template-columns</span>: <span class="code-value">1fr</span>;
+}
+
+<span class="code-comment">/* Tablet */</span>
+<span class="code-at">@media</span> (<span class="code-value">min-width: 640px</span>) {
+  <span class="code-selector">.grid</span> {
+    <span class="code-property">grid-template-columns</span>: 
+      <span class="code-value">repeat(2, 1fr)</span>;
+  }
+}
+
+<span class="code-comment">/* Desktop */</span>
+<span class="code-at">@media</span> (<span class="code-value">min-width: 1024px</span>) {
+  <span class="code-selector">.grid</span> {
+    <span class="code-property">grid-template-columns</span>: 
+      <span class="code-value">repeat(3, 1fr)</span>;
+  }
+}</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY SECTION ========== -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Gallery</span>
+        <h2>Responsive <span class="gradient-text">Image Grid</span></h2>
+        <p class="section-description">Images that reflow from 1 column on mobile to 3 columns on desktop.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://picsum.photos/seed/resp-one/600/400.jpg" alt="Responsive layout example" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Mobile Layout</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/seed/resp-two/600/400.jpg" alt="Tablet layout example" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Tablet Layout</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/seed/resp-three/600/400.jpg" alt="Desktop layout example" loading="lazy">
+          <div class="gallery-overlay">
+            <span>Desktop Layout</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact" class="contact">
+    <div class="container contact-grid">
+      <div class="contact-content">
+        <span class="badge">Contact</span>
+        <h2>Get In <span class="gradient-text">Touch</span></h2>
+        <p>Have questions about responsive design? Send us a message.</p>
+        <div class="contact-info">
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <span>123 Dev Street, Web City</span>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📧</span>
+            <span>hello@devstudio.com</span>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <span>+1 (555) 123-4567</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="return false;">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Your message..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-full">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">DevStudio</a>
+        <p>Building responsive, beautiful websites with clean HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <a href="#hero">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+      <div class="footer-links">
+        <h4>Resources</h4>
+        <a href="#">Documentation</a>
+        <a href="#">Tutorials</a>
+        <a href="#">Blog</a>
+        <a href="#">Support</a>
+      </div>
+      <div class="footer-links">
+        <h4>Connect</h4>
+        <a href="#">Twitter</a>
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 DevStudio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
